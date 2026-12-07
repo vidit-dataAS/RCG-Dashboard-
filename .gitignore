@@ -51,3 +51,6 @@ next-env.d.ts
 # client data workbooks (repo is public — keep these local / in Supabase only)
 *.xlsx
 *.xls
+
+.vercel
+.env*
