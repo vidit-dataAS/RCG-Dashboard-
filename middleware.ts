@@ -11,6 +11,8 @@ export async function middleware(request: NextRequest) {
     pathname.startsWith('/net-asset') ||
     pathname.startsWith('/yep-vs-nifty') ||
     pathname.startsWith('/upload') ||
+    pathname.startsWith('/strategies') ||
+    pathname.startsWith('/backoffice') ||
     pathname.startsWith('/admin') ||
     pathname.startsWith('/update-security-config-31f2') ||
     pathname.startsWith('/api/portfolio-data') ||
